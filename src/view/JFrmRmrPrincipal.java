@@ -122,6 +122,7 @@ public class JFrmRmrPrincipal extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void jMnuUsuariosActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMnuUsuariosActionPerformed
+        
         // TODO add your handling code here:
     }//GEN-LAST:event_jMnuUsuariosActionPerformed
 
